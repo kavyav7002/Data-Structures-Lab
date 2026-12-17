@@ -1,0 +1,48 @@
+# Executable and object files
+*.exe
+*.out
+*.o
+*.obj
+*.lib
+*.a
+
+# Build directories
+build/
+dist/
+out/
+bin/
+obj/
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
+logs/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# VS Code temporary configuration
+.vscode/*
+!.vscode/extensions.json
+*.code-workspace
+
+# Environment variables containing secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
